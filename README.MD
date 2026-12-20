@@ -17,7 +17,7 @@ Published via NuGet:
 Kipon.Excel(https://www.nuget.org/packages/Kipon.Excel/)
 
 ```console
-PM> Install-Package Kipon.Excel -Version 1.0.14-alpha
+PM> Install-Package Kipon.Excel
 ```
 
 ### Simple usage
@@ -60,6 +60,9 @@ namespace MyExcelApp
 
 
 ### Changelog
+
+#### 1.1.2
+Upgraded to document format newest version
 
 #### 1.0.24
 Fixed decimals format. If a property as marked with Decimals attribute, the content of the cell will be number styled accordingly.  0 .. 5 decimals is supported. Beyond 5 decimals, default number format will be used.
