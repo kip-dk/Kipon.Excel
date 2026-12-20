@@ -1,4 +1,4 @@
-# Library for streaming .NET object data between .NET and Excel, 2022-08-07
+# Library for streaming .NET object data between .NET and Excel, 2026-12-20
 
 ## C# to Excel, with a streaming approach.
 This library aim to add simplicity in the process of taging C# data, and put them into editable excel sheets, and the get the data back into a C# context without to much of an effort.
@@ -60,6 +60,8 @@ namespace MyExcelApp
 
 
 ### Changelog
+### 1.1.3 
+updated readme, and change framework to .NET Standard 2.0
 
 #### 1.1.2
 Upgraded to document format newest version
@@ -75,4 +77,4 @@ Support write of Dictionary properties, A dictionary property must be ether defi
 
 
 
-Last updated: 2021-01-24.
+Last updated: 2026-12-20.
